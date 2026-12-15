@@ -1,0 +1,1 @@
+summary(loto$nombre_de_gagnant_au_rang1)
