@@ -51,3 +51,22 @@ D'un point de vue financier, le jeu présente une espérance de gain négative. 
 Au-delà de l'argent, jouer permet aussi de rêver, de se divertir et de partager un moment d'espoir. Mais que nous disent réellement les probabilités et les données sur ce jeu ? C'est ce que nous allons explorer.
 
 ## Partie 1
+
+```{r}
+loto |>
+  ggplot(aes(x = rapport_du_rang1)) +
+  geom_histogram(
+    bins = 20,
+    fill = "steelblue",
+    color = "white"
+  ) +
+  scale_x_continuous(
+    labels = scales::label_number(big.mark = " ", decimal.mark = ",")
+  ) +
+  labs(
+    title = "Distribution des gains au rang 1",
+    x = "Gain au rang 1 (€)",
+    y = "Nombre de tirages"
+  ) +
+  theme_minimal()
+```
